@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [`hardening-labs/gasket`](https://github.com/Unskilled0ne/hardening-labs/tree/main/gasket) with its full history. This repository is archived.
+
 # gasket
 
 **A deep-merge that can't pollute `Object.prototype` — prototype pollution proven blocked both ways in CI.**
